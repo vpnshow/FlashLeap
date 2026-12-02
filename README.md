@@ -7,7 +7,7 @@
 > [!NOTE]
 > **30 秒看懂闪跃**
 >
-> [访问官网](https://eoht.net/serve/airport/flashleap) · [查看套餐与优惠](#flashleap-vpn-plans) · [查看测速与解锁](#flashleap-speed-streaming-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
+> <a href="https://eoht.net/serve/airport/flashleap" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#flashleap-vpn-plans) · [查看测速与解锁](#flashleap-speed-streaming-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：闪跃年付版 ¥96、60GB/月，需一次支付全年费用；另有 150GB 至 1TB 的月付档位。
 > - **线路与使用**：主打 IPLC、全节点 1 倍率，可用定制客户端，或将通用订阅导入兼容客户端；页面列有流媒体与 AI 支持。
