@@ -1,6 +1,6 @@
 <a id="flashleap-vpn-review"></a>
 
-# 闪跃(FlashLeap)VPN官网注册地址｜真实测速｜价格与套餐详解
+# 闪跃机场（FlashLeap）VPN评测：官网入口、年付小包与月付套餐
 
 [完整详情与最新套餐](https://eoht.net/serve/airport/flashleap) · [机场仓库汇总](https://github.com/vpnshow/airport-summary)
 
@@ -9,18 +9,18 @@
 >
 > <a href="https://eoht.net/serve/airport/flashleap" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#flashleap-vpn-plans) · [查看测速与解锁](#flashleap-speed-streaming-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
-> - **入门方案**：闪跃年付版 ¥96、60GB/月，需一次支付全年费用；另有 150GB 至 1TB 的月付档位。
+> - **入门方案**：月付从 ¥24、150GB/月起；年付小包 ¥96/年、60GB/月，一次付清。月付档位最高提供 1TB/月。
 > - **线路与使用**：主打 IPLC、全节点 1 倍率，可用定制客户端，或将通用订阅导入兼容客户端；页面列有流媒体与 AI 支持。
 > - **优惠条件**：`shanyue` 享 8 折，限指定套餐及付款周期、**限用一次，不含闪跃年付小包**；实际可选周期与折后价格以结算页为准。
 >
 
-闪跃（FlashLeap）同时提供定制客户端和通用机场订阅，常见叫法包括“FlashLeap VPN”“闪跃梯子”和“闪跃机场”。使用通用订阅时，可将订阅导入兼容客户端，再使用其中的代理节点；页面套餐均列为全节点 1 倍率，可先按每月流量选择档位，再确认自己偏好的使用方式。
+闪跃（FlashLeap）可通过定制客户端登录，也可把通用订阅导入兼容软件。套餐均为全节点 1 倍率，实际选档可按每月的流量需求和付款周期比较。
 
 <a id="flashleap-official-website"></a>
 
 ## 闪跃(FlashLeap)VPN官网与优惠注册入口
 
-**最低门槛为 60GB/月闪跃年付版，年付 ¥96。**
+**年付小包 ¥96/年，60GB/月；闪动套餐 ¥24/月，150GB/月。**
 
 [立即购买闪跃套餐](https://eoht.net/serve/airport/flashleap)
 
@@ -38,7 +38,7 @@
 - 所有套餐为全节点 x1 倍率；
 - 页面列有原生 IP 与主流流媒体支持；
 - 支持 ChatGPT、Claude、Gemini 等 AI 工具；
-- 支持通用订阅，并提供定制客户端。
+- 可直接登录定制客户端，也可[按设备查看客户端教程](https://eoht.net/serve/antiwall/summary)，将通用订阅地址导入兼容软件。
 
 <a id="flashleap-vpn-plans"></a>
 
@@ -50,7 +50,7 @@
 >
 > - **8 折优惠码**：`shanyue`，减免 20%；公告标注**永久有效，限用一次**。
 > - **指定套餐**：**闪动（Flicker）、飞跃（Leap）、瞬移（Teleport）、跃迁（Warp）**，闪跃年付小包不在适用名单内。
-> - **指定周期**：月付、季付、半年付、年付、两年付、三年付；实际可选周期与折后价格以结算页为准。
+> - **指定周期**：月付、季付、半年付、年付、两年付、三年付。选购上述指定套餐的年付方案时，用码可按表中年付标价再打 8 折。
 > - **新手建议**：轻度使用选择 **小包**；需要流媒体和 AI 服务可按月流量选择 Flicker、Leap、Teleport 或 Warp。
 >
 
@@ -93,7 +93,7 @@
 
 ### 闪跃(FlashLeap)VPN定制客户端和通用订阅怎么选？
 
-希望登录后直接使用，可先核对定制客户端支持的系统；已经熟悉代理客户端，则可选通用订阅。具体导入方式可继续查看[客户端教程汇总](https://eoht.net/serve/antiwall/summary)。
+希望登录后直接使用，可先核对定制客户端支持的系统；已经熟悉代理客户端，则可选通用订阅。
 
 <a id="flashleap-discount-and-traffic-ratio"></a>
 
