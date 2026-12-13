@@ -10,8 +10,8 @@
 > <a href="https://eoht.net/serve/airport/flashleap" target="_blank" rel="sponsored noreferrer">访问官网</a> · [查看套餐与优惠](#flashleap-vpn-plans) · [查看测速与解锁](#flashleap-speed-streaming-test) · [查看机场推荐一览表](https://eoht.net/serve/airport/summary#vpn-airport-plan-comparison)
 >
 > - **入门方案**：月付从 ¥24、150GB/月起；年付小包 ¥96/年、60GB/月，一次付清。月付档位最高提供 1TB/月。
-> - **线路与使用**：主打 IPLC、全节点 1 倍率，可用定制客户端，或将通用订阅导入兼容客户端；页面列有流媒体与 AI 支持。
 > - **优惠条件**：`shanyue` 享 8 折，限指定套餐及付款周期、**限用一次，不含闪跃年付小包**。
+> - **线路与使用**：主打 IPLC、全节点 1 倍率，可用定制客户端，或将通用订阅导入兼容客户端；页面列有流媒体与 AI 支持。
 >
 
 闪跃（FlashLeap）可通过定制客户端登录，也可把通用订阅导入兼容软件。套餐均为全节点 1 倍率，实际选档可按每月的流量需求和付款周期比较。
